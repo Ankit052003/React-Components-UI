@@ -34,10 +34,10 @@ A powerful data table component with sorting and selection:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/react-components-ui.git
+git clone https://github.com/Ankit052003/React-Components-UI.git
 
 # Navigate to the project directory
-cd react-components-ui
+cd React-Components-UI
 
 # Install dependencies
 npm install
@@ -220,7 +220,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [Ankit052003](https://github.com/Ankit052003)
 
 ### Code Splitting
 

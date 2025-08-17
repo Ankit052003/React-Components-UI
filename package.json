@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "description": "A modern, customizable React component library built with TypeScript, Tailwind CSS, and Storybook",
   "keywords": ["react", "components", "ui", "typescript", "tailwind", "storybook"],
-  "homepage": "https://github.com/yourusername/react-components-ui#readme",
+  "homepage": "https://github.com/Ankit052003/React-Components-UI#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/react-components-ui.git"
+    "url": "git+https://github.com/Ankit052003/React-Components-UI.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/react-components-ui/issues"
+    "url": "https://github.com/Ankit052003/React-Components-UI/issues"
   },
   "author": "Your Name",
   "license": "MIT",
